@@ -21,8 +21,8 @@ Funcționează direct pe telefon, fără server și fără conturi. Codul e open
 
 ## Contact
 
-🌐 [voltacademy.app](https://voltacademy.app) · 💬 [WhatsApp](https://wa.me/40756069129) · ✉️ contact@voltacademy.app
-🎵 TikTok [@volt.academy8](https://www.tiktok.com/@volt.academy8) (RO) · [@volt.academy2](https://www.tiktok.com/@volt.academy2) (EN)
-👍 [Facebook](https://www.facebook.com/voltacademyapp) · 📸 [Instagram](https://www.instagram.com/voltacademysoftware/)
+🌐 [voltacademy.app](https://voltacademy.app) · 💬 [WhatsApp](https://wa.me/40756069129) · ✉️ contact@voltacademy.app<br>
+🎵 TikTok [@volt.academy8](https://www.tiktok.com/@volt.academy8) (RO) · [@volt.academy2](https://www.tiktok.com/@volt.academy2) (EN)<br>
+👍 [Facebook](https://www.facebook.com/voltacademyapp) · 📸 [Instagram](https://www.instagram.com/voltacademysoftware/)<br>
 
 Volt Academy SRL · București, România
